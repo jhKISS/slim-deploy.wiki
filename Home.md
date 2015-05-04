@@ -33,9 +33,10 @@ It's clearly fixed which are the points of interest. What are the included and e
 - There should be no need to count the produced code as erased. An integrated backup-framework has not to be an add. It's part of the core solution - a customizable part of the core certainly.
 
 ## Limitations
-- Some parts of the project are so complex - there will be a need to outsource them into an seperate project
+- Some parts of the project are so complex - there will be a need to outsource them into a/some project(s) seperately.
 - No reinvention of a wheel: Thanks to git!
 
 ## Licence
 Code: Apache 2.0
+
 Content: BY
