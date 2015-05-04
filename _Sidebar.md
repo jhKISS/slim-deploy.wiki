@@ -1,0 +1,6 @@
+[[Home|Home]]
+    [[Welcome|#welcome-to-the-slim-deploy-wiki]]
+        [[Idea|#the-idea-behind]]
+        [[Design|#some-important-points-of-the-design]]
+        [[Limitations|#limitations]]
+        [[License|#licence]]
